@@ -1,0 +1,15 @@
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InterfacesDemo/bin/Debug/net9.0/InterfacesDemo
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InterfacesDemo/bin/Debug/net9.0/InterfacesDemo.deps.json
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InterfacesDemo/bin/Debug/net9.0/InterfacesDemo.runtimeconfig.json
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InterfacesDemo/bin/Debug/net9.0/InterfacesDemo.dll
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InterfacesDemo/bin/Debug/net9.0/InterfacesDemo.pdb
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InterfacesDemo/obj/Debug/net9.0/InterfacesDemo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InterfacesDemo/obj/Debug/net9.0/InterfacesDemo.AssemblyInfoInputs.cache
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InterfacesDemo/obj/Debug/net9.0/InterfacesDemo.AssemblyInfo.cs
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InterfacesDemo/obj/Debug/net9.0/InterfacesDemo.csproj.CoreCompileInputs.cache
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InterfacesDemo/obj/Debug/net9.0/InterfacesDemo.dll
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InterfacesDemo/obj/Debug/net9.0/refint/InterfacesDemo.dll
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InterfacesDemo/obj/Debug/net9.0/InterfacesDemo.pdb
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InterfacesDemo/obj/Debug/net9.0/InterfacesDemo.genruntimeconfig.cache
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InterfacesDemo/obj/Debug/net9.0/ref/InterfacesDemo.dll
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InterfacesDemo/obj/Debug/net9.0/InterfacesDemo.sourcelink.json
