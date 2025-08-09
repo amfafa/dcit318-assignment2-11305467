@@ -1,0 +1,14 @@
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InheritanceDemo/bin/Debug/net9.0/InheritanceDemo
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InheritanceDemo/bin/Debug/net9.0/InheritanceDemo.deps.json
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InheritanceDemo/bin/Debug/net9.0/InheritanceDemo.runtimeconfig.json
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InheritanceDemo/bin/Debug/net9.0/InheritanceDemo.dll
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InheritanceDemo/bin/Debug/net9.0/InheritanceDemo.pdb
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InheritanceDemo/obj/Debug/net9.0/InheritanceDemo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InheritanceDemo/obj/Debug/net9.0/InheritanceDemo.AssemblyInfoInputs.cache
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InheritanceDemo/obj/Debug/net9.0/InheritanceDemo.AssemblyInfo.cs
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InheritanceDemo/obj/Debug/net9.0/InheritanceDemo.csproj.CoreCompileInputs.cache
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InheritanceDemo/obj/Debug/net9.0/InheritanceDemo.dll
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InheritanceDemo/obj/Debug/net9.0/refint/InheritanceDemo.dll
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InheritanceDemo/obj/Debug/net9.0/InheritanceDemo.pdb
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InheritanceDemo/obj/Debug/net9.0/InheritanceDemo.genruntimeconfig.cache
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/InheritanceDemo/obj/Debug/net9.0/ref/InheritanceDemo.dll
