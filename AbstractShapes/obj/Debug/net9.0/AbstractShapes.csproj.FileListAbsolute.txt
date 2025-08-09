@@ -1,0 +1,15 @@
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/AbstractShapes/bin/Debug/net9.0/AbstractShapes
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/AbstractShapes/bin/Debug/net9.0/AbstractShapes.deps.json
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/AbstractShapes/bin/Debug/net9.0/AbstractShapes.runtimeconfig.json
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/AbstractShapes/bin/Debug/net9.0/AbstractShapes.dll
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/AbstractShapes/bin/Debug/net9.0/AbstractShapes.pdb
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/AbstractShapes/obj/Debug/net9.0/AbstractShapes.GeneratedMSBuildEditorConfig.editorconfig
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/AbstractShapes/obj/Debug/net9.0/AbstractShapes.AssemblyInfoInputs.cache
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/AbstractShapes/obj/Debug/net9.0/AbstractShapes.AssemblyInfo.cs
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/AbstractShapes/obj/Debug/net9.0/AbstractShapes.csproj.CoreCompileInputs.cache
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/AbstractShapes/obj/Debug/net9.0/AbstractShapes.dll
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/AbstractShapes/obj/Debug/net9.0/refint/AbstractShapes.dll
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/AbstractShapes/obj/Debug/net9.0/AbstractShapes.pdb
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/AbstractShapes/obj/Debug/net9.0/AbstractShapes.genruntimeconfig.cache
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/AbstractShapes/obj/Debug/net9.0/ref/AbstractShapes.dll
+/Users/amfafa/Desktop/dcit318-assignment2-11305467/dcit318-assignment2-11305467/AbstractShapes/obj/Debug/net9.0/AbstractShapes.sourcelink.json
